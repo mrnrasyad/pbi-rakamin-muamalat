@@ -1,4 +1,4 @@
-# Analisis Penjualan PT Sejahtera Bersama
+# Analisis Penjualan Bank Muamalat
 
 Project BI Analyst (Bank Muamalat x Rakamin Academy): data penjualan 2020-2021.
 
